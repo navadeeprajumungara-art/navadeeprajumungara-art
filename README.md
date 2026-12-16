@@ -1,6 +1,6 @@
 ## About
 
-I am Mungara Navadeep Raju, a passionate Electronics and Communication Engineering (ECE) student with a strong interest in Artificial Intelligence, Embedded Systems, VLSI Design, and the Internet of Things (IoT).
+I am Mungara Navadeep Raju, a passionate Electronics and Communication Engineering (ECE) student with a strong interest in Embedded Systems, VLSI Design, and the Internet of Things (IoT).
 
 I enjoy exploring new technologies and developing practical solutions through hardware and software integration. I have hands-on experience working with ESP32, Arduino, sensors, microcontrollers, and IoT-based applications.
 
