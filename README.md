@@ -1,16 +1,15 @@
-## Hi there 👋
+## About
 
-<!--
-**navadeeprajumungara-art/navadeeprajumungara-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am Mungara Navadeep Raju, a passionate Electronics and Communication Engineering (ECE) student with a strong interest in Artificial Intelligence, Embedded Systems, VLSI Design, and the Internet of Things (IoT).
 
-Here are some ideas to get you started:
+I enjoy exploring new technologies and developing practical solutions through hardware and software integration. I have hands-on experience working with ESP32, Arduino, sensors, microcontrollers, and IoT-based applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have worked on projects such as DriverGuard – Vehicle Health and Safety System, Smart Mining Safety Helmet, and an Automated River Waste Collection Robot.
+
+I also have professional work experience as a Line Key Operator at MIVI and a Line Coordinator at TESCOM, Electronics City, Bangalore. These experiences helped me develop teamwork, coordination, communication, and problem-solving skills.
+
+I am also selected for the AMD AI Academy, where I aim to strengthen my knowledge of Artificial Intelligence and Machine Learning.
+
+**Career Interests:** AI Engineering | Embedded Systems | VLSI Design | Machine Learning | IoT
+
+I am always eager to learn new technologies, improve my technical skills, collaborate with innovative teams, and contribute to real-world engineering solutions.
